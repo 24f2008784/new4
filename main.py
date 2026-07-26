@@ -58,7 +58,7 @@ def canonicalize(obj):
     return obj
 
 
-@app.post("/run-control")
+@app.post("/check")
 def run_control(req: RunControlRequest):
 
     # ------------------------------------------------
